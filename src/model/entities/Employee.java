@@ -1,4 +1,4 @@
-package model;
+package model.entities;
 
 import lombok.*;
 
@@ -11,7 +11,6 @@ import java.util.Random;
 @NoArgsConstructor
 @AllArgsConstructor
 @ToString
-@Builder
 public class Employee {
 
     private Long id;
